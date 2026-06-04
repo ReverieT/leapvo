@@ -1,4 +1,4 @@
-name: leapvo
+name: tjc-leapvo
 channels:
   - pytorch
   - defaults

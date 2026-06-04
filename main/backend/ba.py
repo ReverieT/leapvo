@@ -1,4 +1,4 @@
-import backend.projective_ops as pops
+from . import projective_ops as pops
 import torch
 from torch_scatter import scatter_sum
 
